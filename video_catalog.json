@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-03",
+  "videos": [
+    {
+      "id": "artificial-tears-2026-11-09",
+      "judul": "Aritifisial Tears - 9 November 2026",
+      "kategori": "Video Edukasi",
+      "deskripsi": "Penjelasan tentang artifisial tears oleh Elvan Kamal dan Adinda Khoirun Nisa",
+      "url": "https://www.youtube.com/watch?v=c3uWDGH23oc",
+      "aktif": true,
+      "urutan": 1
+    }
+  ]
+}
