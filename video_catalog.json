@@ -3,13 +3,22 @@
   "updated_at": "2026-12-03",
   "videos": [
     {
+      "id": "steroid-eye-drop-2026-10-16",
+      "judul": "Steroid Eye Drop - 16 Oktober 2026",
+      "kategori": "Video Edukasi",
+      "deskripsi": "Intro Cendo Jabar Edukasi Series 1",
+      "url": "https://www.youtube.com/watch?v=FtbWHhlFMxc",
+      "aktif": true,
+      "urutan": 1
+    },
+    {
       "id": "artificial-tears-2026-11-09",
       "judul": "Aritifisial Tears - 9 November 2026",
       "kategori": "Video Edukasi",
       "deskripsi": "Penjelasan tentang artifisial tears oleh Elvan Kamal dan Adinda Khoirun Nisa",
       "url": "https://www.youtube.com/watch?v=c3uWDGH23oc",
       "aktif": true,
-      "urutan": 1
+      "urutan": 2
     }
   ]
 }
