@@ -1,6 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-07 17:46:20",
+  "categories": [
+    "Edukasi Produk",
+    "Lainnya",
+    "Pengetahuan Umum",
+    "Tutorial F3",
+    "Video Edukasi",
+    "Webinar"
+  ],
   "videos": [
     {
       "id": "steroid-eye-drop-2026-10-16",
@@ -19,6 +27,15 @@
       "url": "https://www.youtube.com/watch?v=c3uWDGH23oc",
       "aktif": true,
       "urutan": 2
+    },
+    {
+      "id": "test",
+      "urutan": 3,
+      "judul": "test",
+      "kategori": "Lainnya",
+      "deskripsi": "lagu",
+      "url": "https://www.youtube.com/watch?v=WZYUSaHlGlk",
+      "aktif": true
     }
   ]
 }
