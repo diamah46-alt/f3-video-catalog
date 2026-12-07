@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07 17:48:53",
+  "updated_at": "2026-12-07 17:51:13",
   "categories": [
     "Edukasi Produk",
     "Lainnya",
@@ -27,15 +27,6 @@
       "url": "https://www.youtube.com/watch?v=c3uWDGH23oc",
       "aktif": true,
       "urutan": 2
-    },
-    {
-      "id": "tesss",
-      "urutan": 3,
-      "judul": "tesss",
-      "kategori": "Video Edukasi",
-      "deskripsi": "teas",
-      "url": "https://www.youtube.com/watch?v=fOrdcQ9CE5w",
-      "aktif": true
     }
   ]
 }
