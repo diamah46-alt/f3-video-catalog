@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07 17:46:20",
+  "updated_at": "2026-12-07 17:48:31",
   "categories": [
     "Edukasi Produk",
     "Lainnya",
@@ -27,15 +27,6 @@
       "url": "https://www.youtube.com/watch?v=c3uWDGH23oc",
       "aktif": true,
       "urutan": 2
-    },
-    {
-      "id": "test",
-      "urutan": 3,
-      "judul": "test",
-      "kategori": "Lainnya",
-      "deskripsi": "lagu",
-      "url": "https://www.youtube.com/watch?v=WZYUSaHlGlk",
-      "aktif": true
     }
   ]
 }
